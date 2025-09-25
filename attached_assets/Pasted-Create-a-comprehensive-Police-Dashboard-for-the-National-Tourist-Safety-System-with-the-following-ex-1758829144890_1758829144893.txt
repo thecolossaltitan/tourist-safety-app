@@ -1,0 +1,153 @@
+Create a comprehensive Police Dashboard for the National Tourist Safety System with the following exact specifications:
+
+## APPLICATION OVERVIEW
+- Platform: Web-based dashboard (HTML/CSS/JavaScript)
+- Primary users: Police officials and emergency responders
+- Purpose: Monitor tourist safety, respond to emergencies, and maintain incident logs
+
+## DASHBOARD STRUCTURE
+Create a navigation sidebar with these 6 main sections:
+1. Anomaly Alerts
+2. Reports 
+3. Emergency Dispatch
+4. Geofence Zones
+5. Incident Reports
+6. System Settings
+
+## SECTION 1: ANOMALY ALERTS
+**Functionality**: Automatically detect tourists in potential danger through location monitoring
+
+**Layout**:
+- Left panel: List of tourists with potential emergencies
+- Right panel: Interactive map showing tourist locations
+
+**Tourist List Requirements**:
+- Display cards for each tourist with problem detected
+- Each card must show:
+  * Tourist name and passport number
+  * Current district/location
+  * Type of emergency (Medical, Security, Natural Disaster, Lost)
+  * Risk level indicator (High/Medium/Low) with color coding
+  * Duration of anomaly detection
+  * Timestamp of last location update
+
+**Action Buttons** (below each tourist card):
+- [SEND AMBULANCE] - For medical emergencies
+- [DISPATCH POLICE] - For security threats  
+- [SEND FIREBRIGADE] - For fire/natural disasters
+
+**Map Requirements**:
+- Show all tourists as markers color-coded by risk level
+- Clicking a marker should highlight the corresponding tourist card
+- Display geofence boundaries for restricted zones
+
+## SECTION 2: REPORTS
+**Functionality**: Handle manual reports submitted by tourists via external app
+
+**Layout**: Similar to Anomaly Alerts but for user-submitted reports
+
+**Report Display**:
+- List of reports with tourist details
+- Report category (Medical, Security, Fire, Other)
+- Urgency level (High/Medium/Low)
+- Report description/text
+- Timestamp of report submission
+
+**Action Buttons** (for each report):
+- [SEND AMBULANCE]
+- [DISPATCH POLICE] 
+- [SEND FIREBRIGADE]
+
+## SECTION 3: EMERGENCY DISPATCH
+**Functionality**: Coordinate responses for HIGH RISK cases from both Anomaly Alerts and Reports
+
+**Layout**: Priority queue system showing only HIGH RISK emergencies
+
+**For Each High Risk Case**:
+- Clear emergency type identification
+- Automated response suggestions based on emergency type:
+  * MEDICAL: "Nearest hospital: [Name], [Distance]. Send ambulance via [Route]"
+  * SECURITY: "Nearest police station: [Name], [Distance]. Safe locations: [List 3 options]"
+  * FIRE: "Nearest fire station: [Name], [Distance]. Evacuation routes: [Show on map]"
+  * NATURAL DISASTER: "Shelter locations: [List]. Evacuation protocol: [Details]"
+
+**Smart Response Features**:
+- Auto-calculate nearest emergency services
+- Suggest optimal routes for response teams
+- Provide safe location recommendations based on emergency type
+- Estimated response time calculations
+
+**Action Interface**:
+- Large, prominent dispatch buttons for each emergency type
+- Status tracking for dispatched units
+- Communication interface to send instructions to tourists
+
+## SECTION 4: INCIDENT REPORTS
+**Functionality**: Maintain complete logs of all incidents and responses
+
+**Layout**: Searchable, filterable table with detailed records
+
+**Log Entries Must Include**:
+- Incident ID and timestamp
+- Tourist information (name, passport, location)
+- Emergency type and risk level
+- Source (Anomaly Detection / User Report)
+- Action taken (Ambulance/Police/Firebrigade dispatched)
+- Response team details
+- Dispatch time and arrival time
+- Resolution status and notes
+- Response duration metrics
+
+**Filtering Options**:
+- By date range
+- By emergency type
+- By response team
+- By resolution status
+
+**Metrics Dashboard**:
+- Average response time
+- Resolution rate by emergency type
+- Most common incident locations
+- Team performance statistics
+
+## SECTION 5: GEOFENCE ZONES
+**Functionality**: Define and monitor restricted areas
+
+**Features**:
+- Visual map interface to draw geofence boundaries
+- Zone categorization (High Risk, Medium Risk, Restricted)
+- Alert settings for each zone type
+- Tourist entry/exit logging for each zone
+
+## SECTION 6: SYSTEM SETINGS
+**Functionality**: Administrative controls
+
+**Features**:
+- User management for police personnel
+- Alert threshold configurations
+- Notification preferences
+- System status monitoring
+
+## TECHNICAL REQUIREMENTS
+- Responsive design that works on desktop and tablet
+- Real-time data updates (simulate with JavaScript)
+- Color-coded risk indicators (Red=High, Orange=Medium, Green=Low)
+- Professional government-style interface with Ministry branding
+- Secure authentication system (simplified for prototype)
+
+## DATA STRUCTURE
+Create sample data for 15-20 tourists with:
+- Varied risk levels and emergency types
+- Different districts/locations
+- Mixed sources (anomaly detection and user reports)
+
+## DELIVERABLES
+Provide complete, working HTML/CSS/JavaScript code that includes:
+- Navigation between all 6 sections
+- Functional action buttons (with confirmation dialogs)
+- Interactive map placeholder with marker simulation
+- Sample data population
+- Responsive layout
+- Professional styling matching government standards
+
+Priority: Focus on making the Anomaly Alerts, Reports, and Emergency Dispatch sections fully functional first.
